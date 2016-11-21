@@ -1,6 +1,6 @@
 Welcome to the Arduino-GPS-GSM wiki!
 
-## My idea is to create a cheap portable GSP tracker with GSM.
+## My idea is to create a cheap portable GPS tracker with GSM.
 
 ### Components
 
