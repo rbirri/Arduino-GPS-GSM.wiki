@@ -12,5 +12,4 @@ Welcome to the Arduino-GPS-GSM wiki!
 
 ### Functional needs
 
-- Polling frequency should be remotely managed (by texting the module)
-- Report to gmaps
+- Texting the module should return the GPS position.
